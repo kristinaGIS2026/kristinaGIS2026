@@ -141,9 +141,10 @@ body {
 }
 
 .map-frame img {
-    display: block;
-    width: 100%;
-    height: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .map-placeholder {
