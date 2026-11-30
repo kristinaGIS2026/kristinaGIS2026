@@ -50,21 +50,67 @@
         <h2 class="section-title">Spatial analysis<br>in action.</h2>
       </div>
 
-      <!-- PROJECT 01 -->
-      <article class="project">
-        <div class="project-info">
-          <p class="project-number">01 / HOUSING</p>
-          <h3>Mapping Housing Vacancy in Miami-Dade County</h3>
-          <p class="project-category">FLORIDA · HOUSING & DEMOGRAPHICS</p>
-          <a href="#miami-map" class="project-link">VIEW MAP ↓</a>
-        </div>
+     
+<!-- PROJECT 01 -->
+<article class="project">
 
-        <div class="map-frame" id="miami-map">
-  <img
-    src="/kristinaGIS2026/images/miami-vacancy.jpg"
-    alt="Miami-Dade County vacant housing map">
-</div>
-      </article>
+  <div class="project-info">
+    <p class="project-number">01 / HOUSING</p>
+    <h3>Mapping Housing Vacancy in Miami-Dade County</h3>
+    <p class="project-category">FLORIDA · HOUSING & DEMOGRAPHICS</p>
+    <a href="#miami-map" class="project-link">VIEW MAP ↓</a>
+  </div>
+
+  <div class="map-frame" id="miami-map">
+    <img
+      src="/kristinaGIS2026/images/miami-vacancy.jpg"
+      alt="Miami-Dade County vacant housing map">
+  </div>
+
+  <div class="project-details">
+
+    <div class="project-description">
+      <h4>PROJECT OVERVIEW</h4>
+      <p>
+        This map shows the percentage of vacant housing across
+        Miami-Dade County census tracts, highlighting differences
+        in housing occupancy throughout the county. The goal was
+        to identify areas with higher concentrations of vacant
+        housing and understand how vacancy rates vary across
+        the county.
+      </p>
+      <p>
+        One of the main challenges was that the original shapefile
+        did not contain the necessary housing data, so the census
+        tract boundaries had to be joined with a separate dataset.
+        I also calculated the percentage of vacant housing using
+        existing housing values to make the data meaningful for
+        comparison.
+      </p>
+      <p>
+        The resulting choropleth map shows patterns of housing
+        vacancy and areas that may benefit from further
+        investigation into housing availability and neighborhood
+        conditions.
+      </p>
+    </div>
+
+    <div class="project-methods">
+      <h4>GIS METHODS & TECHNIQUES</h4>
+      <ul>
+        <li><strong>Joining Data:</strong> Connected the census tract shapefile with a separate census data table.</li>
+        <li><strong>Coordinate Systems:</strong> Changed the original geographic coordinate system to an appropriate projected coordinate system.</li>
+        <li><strong>Field Calculations:</strong> Created a new field and calculated the percentage of vacant housing.</li>
+        <li><strong>Attribute Table Management:</strong> Reviewed housing values and organized the relevant data.</li>
+        <li><strong>Choropleth Mapping:</strong> Used graduated symbology to represent vacancy percentages across census tracts.</li>
+        <li><strong>Cartographic Design:</strong> Applied color classification, visual hierarchy, and map layout principles.</li>
+      </ul>
+    </div>
+
+  </div>
+
+</article>
+
 
       <!-- PROJECT 02 -->
       <article class="project">
