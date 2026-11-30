@@ -310,10 +310,12 @@ body {
 /* Section headings */
 .project-details h4 {
     color: var(--orange);
-    font-size: 15px;
-    font-weight: 600;
+    font-size: 18px;
+    font-weight: 700;
     letter-spacing: 2px;
-    margin-bottom: 28px;
+    margin-bottom: 30px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--orange);
 }
 
 /* Overview */
