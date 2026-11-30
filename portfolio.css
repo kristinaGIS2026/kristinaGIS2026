@@ -118,7 +118,11 @@ body {
 }
 
 .project {
-    padding: 65px 0;
+    display: grid;
+    grid-template-columns: 0.8fr 1.5fr;
+    gap: 55px;
+    align-items: center;
+    padding: 75px 0;
     border-bottom: 1px solid #D8D5CC;
 }
 
