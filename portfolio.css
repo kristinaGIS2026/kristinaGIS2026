@@ -214,3 +214,26 @@ body {
         padding: 65px 0;
     }
 }
+/* Navigation styling */
+.nav-brand {
+  color: #f5f1e8;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.nav-links a {
+  color: #f5f1e8;
+  text-decoration: none;
+  margin-left: 28px;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #55c7b5;
+}
+
+/* Remove default link styling */
+.nav-links a:visited {
+  color: #f5f1e8;
+}
