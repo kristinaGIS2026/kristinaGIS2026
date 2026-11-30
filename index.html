@@ -1,76 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Full Width Pics - Start Bootstrap Template</title>
-        <!-- Favicon-->
-       <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-        <link href="./portfolio.css" rel="stylesheet" />
-    </head>
-    <body>
-        <!-- Responsive navbar-->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-            <div class="container">
-                <a class="navbar-brand" href="#!">Start Bootstrap</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#!">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#!">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#!">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-        <!-- Header - set the background image for the header in the line below-->
-        <header class="py-5 bg-image-full" style="background-image: url('https://source.unsplash.com/wfh8dDlNFOk/1600x900')">
-            <div class="text-center my-5">
-                <img class="img-fluid rounded-circle mb-4" src="https://dummyimage.com/150x150/6c757d/dee2e6.jpg" alt="..." />
-                <h1 class="text-white fs-3 fw-bolder">Full Width Pics</h1>
-                <p class="text-white-50 mb-0">Landing Page Template</p>
-            </div>
-        </header>
-        <!-- Content section-->
-        <section class="py-5">
-            <div class="container my-5">
-                <div class="row justify-content-center">
-                    <div class="col-lg-6">
-                        <h2>Full Width Backgrounds</h2>
-                        <p class="lead">A single, lightweight helper class allows you to add engaging, full width background images to sections of your page.</p>
-                        <p class="mb-0">The universe is almost 14 billion years old, and, wow! Life had no problem starting here on Earth! I think it would be inexcusably egocentric of us to suggest that we're alone in the universe.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Image element - set the background image for the header in the line below-->
-        <div class="py-5 bg-image-full" style="background-image: url('https://source.unsplash.com/4ulffa6qoKA/1200x800')">
-            <!-- Put anything you want here! The spacer below with inline CSS is just for demo purposes!-->
-            <div style="height: 20rem"></div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kristina Vo | GIS Portfolio</title>
+
+  <link href="./styles.css" rel="stylesheet">
+  <link href="./portfolio.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="portfolio-nav">
+    <a href="#" class="nav-brand">K V <span>/ GIS PORTFOLIO</span></a>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#skills">GIS Skills</a>
+      <a href="#about">About</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero" id="about">
+    <p class="hero-label">GEOGRAPHIC INFORMATION SYSTEMS · 2026</p>
+
+    <h1>Mapping places.<br>
+      <span>Understanding people.</span>
+    </h1>
+
+    <p class="hero-description">
+      Exploring how geography, data, and public policy intersect
+      through spatial analysis and cartographic storytelling.
+    </p>
+
+    <a href="#projects" class="hero-button">EXPLORE MY WORK ↓</a>
+
+    <div class="hero-bottom">
+      <span>GIS PROJECT PORTFOLIO</span>
+      <span>THREE FEATURED MAPS · 2026</span>
+    </div>
+  </header>
+
+  <!-- PROJECTS SECTION -->
+  <main>
+    <section class="projects-section" id="projects">
+
+      <div class="section-heading">
+        <p class="section-label">SELECTED WORK / 01—03</p>
+        <h2 class="section-title">Spatial analysis<br>in action.</h2>
+      </div>
+
+      <!-- PROJECT 01 -->
+      <article class="project">
+        <div class="project-info">
+          <p class="project-number">01 / HOUSING</p>
+          <h3>Mapping Housing Vacancy in Miami-Dade County</h3>
+          <p class="project-category">FLORIDA · HOUSING & DEMOGRAPHICS</p>
+          <a href="#miami-map" class="project-link">VIEW MAP ↓</a>
         </div>
-        <!-- Content section-->
-        <section class="py-5">
-            <div class="container my-5">
-                <div class="row justify-content-center">
-                    <div class="col-lg-6">
-                        <h2>Engaging Background Images</h2>
-                        <p class="lead">The background images used in this template are sourced from Unsplash and are open source and free to use.</p>
-                        <p class="mb-0">I can't tell you how many people say they were turned off from science because of a science teacher that completely sucked out all the inspiration and enthusiasm they had for the course.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Footer-->
-        <footer class="py-5 bg-dark">
-            <div class="container"><p class="m-0 text-center text-white">Copyright &copy; Your Website 2023</p></div>
-        </footer>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-    <script src="js/scripts.js"></script>
-    </body>
+
+        <div class="map-frame" id="miami-map">
+          <div class="map-placeholder">
+            <span>01</span>
+            <p>MIAMI VACANT HOUSING MAP</p>
+            <small>YOUR MAP IMAGE WILL GO HERE</small>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 02 -->
+      <article class="project">
+        <div class="project-info">
+          <p class="project-number">02 / ELECTIONS</p>
+          <h3>Visualizing Pennsylvania Election Results</h3>
+          <p class="project-category">PENNSYLVANIA · POLITICAL GEOGRAPHY</p>
+          <a href="#pa-map" class="project-link">VIEW MAP ↓</a>
+        </div>
+
+        <div class="map-frame" id="pa-map">
+          <div class="map-placeholder">
+            <span>02</span>
+            <p>PENNSYLVANIA ELECTION MAP</p>
+            <small>YOUR MAP IMAGE WILL GO HERE</small>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 03 -->
+      <article class="project">
+        <div class="project-info">
+          <p class="project-number">03 / ENVIRONMENT</p>
+          <h3>Examining Water Risk in Flint, Michigan</h3>
+          <p class="project-category">MICHIGAN · ENVIRONMENTAL JUSTICE</p>
+          <a href="#flint-map" class="project-link">VIEW MAP ↓</a>
+        </div>
+
+        <div class="map-frame" id="flint-map">
+          <div class="map-placeholder">
+            <span>03</span>
+            <p>FLINT WATER RISK MAP</p>
+            <small>YOUR MAP IMAGE WILL GO HERE</small>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills-section" id="skills">
+      <p class="section-label">TOOLS & METHODS</p>
+      <h2>Building insights<br>through geography.</h2>
+
+      <div class="skills-list">
+        <span class="skill-tag">ArcGIS Pro</span>
+        <span class="skill-tag">Spatial Analysis</span>
+        <span class="skill-tag">Choropleth Mapping</span>
+        <span class="skill-tag">Census Data</span>
+        <span class="skill-tag">Data Visualization</span>
+        <span class="skill-tag">Cartographic Design</span>
+        <span class="skill-tag">GIS Web Mapping</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="portfolio-footer">
+    <p>KRISTINA VO · GIS PORTFOLIO · 2026</p>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
+
+</body>
 </html>
