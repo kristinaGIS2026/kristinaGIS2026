@@ -124,7 +124,7 @@ body {
     align-items: center;
     padding: 75px 0;
     border-bottom: 1px solid #D8D5CC;
-   background: lightblue;
+   background: var(--cream);
 }
 
 .project-number {
