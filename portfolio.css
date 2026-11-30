@@ -24,25 +24,38 @@ body {
 
 .portfolio-nav {
     background: var(--navy);
-    padding: 22px 0;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.portfolio-nav .navbar-brand {
+.nav-brand {
     color: white;
     font-weight: 700;
     letter-spacing: 2px;
+    text-decoration: none;
 }
 
-.portfolio-nav .nav-link {
-    color: #DCE5E8;
-    margin-left: 24px;
-    font-size: 14px;
-}
-
-.portfolio-nav .nav-link:hover {
+.nav-brand span {
     color: var(--teal);
 }
 
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a,
+.nav-links a:visited {
+    color: #DCE5E8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: var(--teal);
+}
 /* HERO SECTION */
 
 .hero {
