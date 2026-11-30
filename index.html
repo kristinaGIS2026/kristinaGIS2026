@@ -112,21 +112,68 @@
 </article>
 
 
-      <!-- PROJECT 02 -->
-      <article class="project">
-        <div class="project-info">
-          <p class="project-number">02 / ELECTIONS</p>
-          <h3>Visualizing Pennsylvania Election Results</h3>
-          <p class="project-category">PENNSYLVANIA · POLITICAL GEOGRAPHY</p>
-          <a href="#pa-map" class="project-link">VIEW MAP ↓</a>
-        </div>
+     
+<!-- PROJECT 02 -->
+<article class="project">
 
-      <div class="map-frame" id="pa-map">
-  <img
-    src="/kristinaGIS2026/images/pa-election.jpeg"
-    alt="Pennsylvania election results map">
-</div>
-      </article>
+  <div class="project-info">
+    <p class="project-number">02 / ELECTIONS</p>
+    <h3>Mapping the 2020 Presidential Election in Pennsylvania</h3>
+    <p class="project-category">PENNSYLVANIA · ELECTION & VOTING DATA</p>
+    <a href="#pa-map" class="project-link">VIEW MAP ↓</a>
+  </div>
+
+  <div class="map-frame" id="pa-map">
+    <img
+      src="/kristinaGIS2026/images/pa-election.jpeg"
+      alt="Pennsylvania 2020 presidential election results map">
+  </div>
+
+  <div class="project-details">
+
+    <div class="project-description">
+      <h4>PROJECT OVERVIEW</h4>
+      <p>
+        This map illustrates the results of the 2020 presidential
+        election across Pennsylvania's counties, showing whether
+        each county voted in favor of Joe Biden or Donald Trump.
+        The goal was to visualize the geographic distribution of
+        political voting patterns and identify which areas
+        supported each candidate.
+      </p>
+      <p>
+        One challenge was connecting the county voting data table
+        to the Pennsylvania county shapefile so that each county
+        could be mapped with its corresponding election results.
+        I used the percentage of votes each candidate received
+        to create six categories, with different shades of red
+        and blue representing the strength of each county's support.
+      </p>
+      <p>
+        The resulting choropleth map highlights the geographic
+        differences in Pennsylvania's voting patterns and makes
+        it easier to compare areas with stronger Republican
+        or Democratic support.
+      </p>
+    </div>
+
+    <div class="project-methods">
+      <h4>GIS METHODS & TECHNIQUES</h4>
+      <ul>
+        <li><strong>Joining Data:</strong> Joined the county voting data table with the Pennsylvania county shapefile.</li>
+        <li><strong>Attribute Table Management:</strong> Reviewed county-level voting data and identified the percentages needed for classification.</li>
+        <li><strong>Field Creation:</strong> Created a new attribute field for coding the six election categories.</li>
+        <li><strong>Field Calculator:</strong> Assigned each county to the appropriate category based on its Republican or Democratic vote percentage.</li>
+        <li><strong>Symbology:</strong> Used categorized symbology to display the six voting categories on one map.</li>
+        <li><strong>Color Classification:</strong> Applied different shades of red and blue to communicate the winning party and strength of support.</li>
+        <li><strong>Cartographic Design:</strong> Applied visual hierarchy, color contrast, and layout principles to make the election results easy to interpret.</li>
+      </ul>
+    </div>
+
+  </div>
+
+</article>
+
 
       <!-- PROJECT 03 -->
       <article class="project">
