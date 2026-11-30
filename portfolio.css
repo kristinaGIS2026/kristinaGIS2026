@@ -227,3 +227,77 @@ body {
         padding: 65px 0;
     }
 }
+/* =================================
+   PORTFOLIO DESIGN POLISH
+================================= */
+
+/* Consistent project spacing */
+.project-card {
+    margin-bottom: 80px;
+}
+
+.project-card h2,
+.project-card h3 {
+    margin-bottom: 20px;
+}
+
+/* Consistent map presentation */
+.map-frame {
+    width: 100%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #111e2d;
+    margin-top: 24px;
+}
+
+.map-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 650px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+/* Subtle project hover effect */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Smooth image hover */
+.map-frame img:hover {
+    transform: scale(1.015);
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .project-card {
+        margin-bottom: 50px;
+    }
+
+    .map-frame {
+        min-height: 200px;
+    }
+
+    .map-frame img {
+        max-height: 450px;
+    }
+
+    .portfolio-nav {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+}
